@@ -10,6 +10,7 @@
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=vinayakrathor&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=vinayakrathor&theme=dracula&hide_border=false&v=2)
+![](https://streak-stats.demolab.com/?user=vinayakrathor&theme=dracula&hide_border=false&v=2)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=vinayakrathor&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
