@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm a passionate Python Developer with experience in building real-world projects and backend applications.  <br>💻 Skilled in Python, MySQL, HTML, CSS, and JavaScript with a strong interest in software development.  <br>📊 I enjoy working on data analysis, automation, and problem-solving using clean and efficient code.  <br>🚀 Currently exploring React, Machine Learning, and advanced backend technologies.  <br>🤝 Open to collaborating on innovative development and open-source projects.  <br>🌱 Dedicated to continuous learning and improving technical and professional skills.  <br>⚡ My goal is to create impactful software solutions that solve real-world problems.
+👋 Hi, I'm a passionate Python Developer with experience in building real-world projects and backend applications.  <br>💻 Skilled in Python, MySQL, HTML, CSS, and JavaScript with a strong interest in software development.  <br>📊 I enjoy working on data analysis, automation, and problem-solving using clean and efficient code.  <br>🚀 Currently exploring React, Machine Learning,and advanced backend technologies.  <br>🤝 Open to collaborating on innovative development and open-source projects.  <br>🌱 Dedicated to continuous learning and improving technical and professional skills.  <br>⚡ My goal is to create impactful software solutions that solve real-world problems.
 
 
 ## 🌐 Socials:
